@@ -50,6 +50,7 @@ h1 em, h2 em { color: var(--red); font-style: normal; font-weight: 900; }
 .button-arrow { font-size: 17px; }
 .text-link { padding-bottom: 4px; display: inline-flex; align-items: center; gap: 9px; border-bottom: 1px solid var(--red); color: var(--green); font-size: 12px; font-weight: 700; transition: color .2s ease; }
 .hero-note { margin-top: 23px; display: flex; align-items: center; gap: 9px; color: var(--muted); font-size: 11px; }
+.hero-note a { color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
 .note-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); }
 .hero-visual { position: relative; min-width: 0; }
 .photo-placeholder { position: relative; display: flex; align-items: flex-end; overflow: hidden; background-color: #e4e0d4; background-image: linear-gradient(135deg, transparent 48%, rgba(49,77,61,.12) 49%, transparent 50%), linear-gradient(45deg, transparent 48%, rgba(182,76,56,.1) 49%, transparent 50%); background-size: 38px 38px, 54px 54px; }
@@ -107,7 +108,6 @@ img.gallery-photo { object-fit: cover; }
 .order-banner h2 em { color: #f4c8b7; }
 .button-light { position: relative; z-index: 1; min-height: 52px; background: var(--paper); color: var(--green); }
 .button-light:hover { background: white; }
-.banner-decoration { position: absolute; top: -72px; right: 29%; color: rgba(255,250,240,.12); font-size: 280px; line-height: 1; }
 .site-footer { min-height: 90px; padding: 20px 7.2%; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
 .footer-brand .brand-mark { width: 32px; height: 32px; font-size: 13px; }
 .footer-brand .brand-name { font-size: 16px; }
@@ -156,7 +156,6 @@ img.gallery-photo { object-fit: cover; }
 	.map-embed { height: 270px; }
 	.order-inner { min-height: 0; padding: 51px 7%; align-items: start; flex-direction: column; gap: 25px; }
 	.order-banner h2 { font-size: 38px; }
-	.banner-decoration { top: 7px; right: -46px; font-size: 200px; }
 	.site-footer { padding: 22px 6%; flex-wrap: wrap; }
 	.site-footer > p { order: 3; width: 100%; }
 	.copyright { margin-left: auto; }
