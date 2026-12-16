@@ -205,7 +205,7 @@ body { background: #191817; }
 .nav-order { display: inline-flex; align-items: center; gap: 9px; border-color: var(--red); background: var(--red); color: #fff; font-weight: 700; }
 .nav-order:hover { border-color: #b92b2d; background: #b92b2d; color: #fff; }
 .whatsapp-icon { width: 20px; height: 20px; flex: 0 0 auto; object-fit: contain; }
-.button-primary { min-width: 222px; gap: 12px; background: var(--red); box-shadow: 0 8px 22px rgba(214,59,56,.22); }
+.button-primary { min-width: 222px; justify-content: center; gap: 12px; background: var(--red); box-shadow: 0 8px 22px rgba(214,59,56,.22); font-size: 14px; }
 .button-primary:hover { background: #b92b2d; }
 .button-light { min-width: 270px; gap: 12px; border: 1px solid #5b4339; background: #211d1a; color: #fff; }
 .button-primary > span:not(.button-arrow), .button-light > span:not(.button-arrow) { white-space: nowrap; }
@@ -227,7 +227,7 @@ body { background: #191817; }
 .map-pin-icon { display: block; width: 18px; height: 22px; flex: 0 0 auto; object-fit: contain; }
 .header-location .map-pin-icon { width: 16px; height: 20px; }
 .detail-icon .map-pin-icon { width: 22px; height: 26px; }
-.header-location > span:last-child { white-space: normal; }
+.header-location > span:last-child { white-space: normal; text-decoration: underline; text-underline-offset: 3px; }
 main section[id] { scroll-margin-top: 100px; }
 
 @media (max-width: 1100px) {
